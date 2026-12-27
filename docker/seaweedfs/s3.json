@@ -1,0 +1,14 @@
+{
+  "identities": [
+    {
+      "name": "ghar-khata",
+      "credentials": [
+        {
+          "accessKey": "gharkhata",
+          "secretKey": "gharkhata-secret-change-me"
+        }
+      ],
+      "actions": ["Admin", "Read", "List", "Tagging", "Write"]
+    }
+  ]
+}

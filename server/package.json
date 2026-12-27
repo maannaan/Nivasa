@@ -1,0 +1,17 @@
+{
+  "name": "ghar-khata-files-api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "../node_modules/.bin/tsx watch index.ts",
+    "start": "../node_modules/.bin/tsx index.ts"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1197.0",
+    "@aws-sdk/s3-request-presigner": "^3.1197.0",
+    "@hono/node-server": "^2.2.0",
+    "@supabase/supabase-js": "^2.121.0",
+    "dotenv": "^18.0.10",
+    "hono": "^5.0.6"
+  }
+}
